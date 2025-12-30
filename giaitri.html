@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://kit.fontawesome.com/d9ba072bee.js" crossorigin="anonymous"></script>
+    <title>Báo Sáng</title>
+    <link rel="stylesheet" href="demuc.css">
+    <script src="demuc.js"></script>
+</head>
+<body>
+    <div class="loichao">
+        <span>Chào mừng các bạn đến với Báo Sáng - Nơi chia sẻ tin tức mới nhất hôm nay</span>
+      </div>
+    <header>
+        
+        <ul class="nav-menu">
+            <li><a href="home.html"><img src="logo.png" alt="Logo" ></a></li>
+            <li><a href="home.html" ><i class="fa-solid fa-house"></i> TRANG CHỦ</a></li>
+            <li><a href="nong.html">NÓNG</a></li>
+            <li><a href="bongda.html">BÓNG ĐÁ</a></li>
+            <li><a href="giaitri.html"class="active">GIẢI TRÍ</a></li>
+            <li><a href="thegioi.html">THẾ GIỚI</a></li>
+            <li><a href="phaidep.html">PHÁI ĐẸP</a></li>
+            <li class="search-item">
+                <div class="search-container">
+                    <input type="text" id="search-input" placeholder="Tìm kiếm..." />
+                    <button onclick="searchContent()"><i class="fa-solid fa-magnifying-glass"></i></button>
+                </div>
+            </li>  
+            <li ><span id="userMenu">
+                <!-- Nếu chưa đăng nhập, hiển thị nút Đăng Nhập -->
+                <a href="login.html" id="loginButton"><i class="fa-solid fa-user" ></i></a>
+            </span>
+            <span id="welcomeMessage" style="display:none;">
+                <span id="usernameDisplay"></span>
+                <a href="javascript:void(0);" onclick="logout()">Đăng Xuất</a>
+            </span></li>
+        </ul>
+    </header>
+    
+    <main>
+        <div class="trangchinh"></div>
+            <div class="item"> 
+                <div class="phanchinh">           
+                <div class="item1">
+                        <a class="item11" href="thapba.html"><img src="thapba.jpg" alt=""><h4>Cận cảnh Tháp Bà Ponagar ở Nha Trang được xếp hạng di tích quốc gia đặc biệt</h4></a>
+                        <a class="item11" href="nhansac2ngdep.html"><img src="nhansac2ngdep.jpg" alt=""><h4>Nhan sắc 2 người đẹp cùng tên được tặng nhà trăm tỷ dịp Valentine, người là Hoa hậu quốc dân, người cao 1m51 vẫn là “hoa hậu”</h4></a></div>
+                <div class="item1">
+                        <a href="damvinhhung.html"><img src="damvinhhung.jpg" alt=""><h2>Đàm Vĩnh Hưng bị dồn đến cùng, đối mặt với nguy cơ mất hàng chục triệu USD trong vụ kiện của tỷ phú Mỹ, hiện sống ra sao?</h2></a></div>           
+                <div class="item1">
+                        <a class="item11" href="xoainon.html"><img src="xoainon.jpg" alt=""><h4>Xoài Non: 'Gil Lê là phần ngọt ngào nhất cuộc đời tôi'</h4></a>
+                        <a class="item11" href="natra.html"><img src="natra.jpg" alt=""><h4>Kỳ tích gọi tên 'Na Tra'</h4></a></div>
+                </div><hr>
+                </div>
+            <div class="item">
+                <div class="item2">
+                <a class="item21" href="baidaquynhon.html"><img src="baidaquynhon.jpg" alt=""><h4>Bãi đá hình vòng cung ở Quy Nhơn hóa 'dải lụa xanh' hút du khách check-in</h4></a>
+                <a class="item21" href="hoaphuongvang.html"><img src="hoaphuongvang.jpg" alt=""><h4>Đến Bảo Lộc, ngắm phượng vàng khoe sắc ở tu viện Bát Nhã</h4></a>
+                <a class="item21" href="nhungcanhdep.html"><img src="nhungcanhdep.jpg" alt=""><h4>Những cảnh đẹp khiến bạn mê mẩn ngay từ cái nhìn đầu tiên</h4></a>
+                <a class="item21" href="hoaanhdao.html"><img src="hoaanhdao.jpg" alt=""><h4>Hoa anh đào khoe sắc trên cao nguyên Mộc Châu</h4></a>
+                </div><hr>
+                </div>  
+            <div class="item">
+                <div class="phannoidung">
+                <div class="item3">
+                    <div class="item31">
+                    <div class="item311"><a href="thapba.html"><img src="thapba.jpg" alt=""><h3>Cận cảnh Tháp Bà Ponagar ở Nha Trang được xếp hạng di tích quốc gia đặc biệt</h3>
+                        </a>Phó Thủ tướng Chính phủ Lê Thành Long vừa ký Quyết định số 152/QĐ-TTg xếp hạng di tích quốc gia đặc biệt đối với 5 di tích, trong đó có di tích Tháp Bà Ponagar.</div>
+                    <div class="item311"><a href="hoaphuongvang.html"><img src="hoaphuongvang.jpg" alt=""><h3>Đến Bảo Lộc, ngắm phượng vàng khoe sắc ở tu viện Bát Nhã</h3>
+                        </a>Mỗi dịp đầu Xuân, phượng vàng lại bung nở tại tu viện Bát Nhã (thành phố Bảo Lộc, tỉnh Lâm Đồng), thu hút du khách đến chụp ảnh và tham quan cảnh chùa</div>
+                    <div class="item311"><a href="baidaquynhon.html"><img src="baidaquynhon.jpg" alt=""><h3>Bãi đá hình vòng cung ở Quy Nhơn hóa 'dải lụa xanh' hút du khách check-in</h3>
+                        </a>Bãi đá dọc bờ biển xã Nhơn Hải (TP Quy Nhơn, Bình Định) phủ rêu xanh mướt, khiến khung cảnh đẹp ngỡ ngàng, thu hút đông đảo người dân và du khách đến check-in.</div>
+                    <div class="item311"><a href="natra.html"><img src="natra.jpg" alt=""><h3>Kỳ tích gọi tên 'Na Tra'</h3>
+                        </a>"Na Tra: Ma Đồng Náo Hải" tạo nên rất nhiều kỷ lục chưa từng có. Người dân Trung Quốc chờ đón khoảnh khắc bộ phim chạm mốc doanh thu 10 tỷ NDT như sự kiện trọng đại.</div>
+                    <div class="item311"><a href="xoainon.html"><img src="xoainon.jpg" alt=""><h3>Xoài Non: 'Gil Lê là phần ngọt ngào nhất cuộc đời tôi'</h3>
+                        </a>Xoài Non đăng ảnh hôn má Gil Lê, kèm status cực ngọt nhân ngày Lễ tình nhân</div>
+                    <div class="item311"><a href="nhungcanhdep.html"><img src="nhungcanhdep.jpg" alt=""><h3>Những cảnh đẹp khiến bạn mê mẩn ngay từ cái nhìn đầu tiên</h3>
+                        </a>Những cảnh đẹp Việt Nam luôn biết cách chiếm trọn cảm tình của các tín đồ đam mê xê dịch.Hà Giang - cảnh đẹp vùng biên viễn
+                    </div>
+                    <div class="item311"><a href="damvinhhung.html"><img src="damvinhhung.jpg" alt=""><h3>Đàm Vĩnh Hưng bị dồn đến cùng, đối mặt với nguy cơ mất hàng chục triệu USD trong vụ kiện của tỷ phú Mỹ, hiện sống ra sao?</h3>
+                        </a>Phía Đàm Vĩnh Hưng sau đó đã đệ đơn kiện tỷ phú Gerard Williams để đòi đền bù thiệt hại. Trong thời gian này, nam ca sĩ liên tục thay đổi yêu cầu về mức bồi thường, từ 15 triệu USD và sau đó tăng thêm thành 50 triệu USD (khoảng 1.270 tỷ đồng).</div>
+                </div>
+                </div>
+                <div class="item4">
+                    <div><a href="chutichhcm.html"><img src="hcm.png" alt=""></a></div>
+                    <div><a href="https://traxanhkhongdo.com.vn/"><img src="traxanh0do.jpg" alt=""></a></div>
+                </div>
+                </div>
+                </div>
+            
+
+
+    </main>
+    <p id="giaitriVisitCount">Số lượt truy cập: 0</p>
+    
+    
+    <footer>
+        <nav><p><a href="home.html"><img src="logo.png" alt="Logo" ></a></p></nav>
+        <nav>
+            <hr>
+            <ul>
+                <li><a href="home.html" class="active"><i class="fa-solid fa-house"></i></a></li>
+                <li><a href="nong.html">NÓNG</a></li>
+                <li><a href="bongda.html">BÓNG ĐÁ</a></li>
+                <li><a href="giaitri.html">GIẢI TRÍ</a></li>
+                <li><a href="thegioi.html">THẾ GIỚI</a></li>
+                <li><a href="phaidep.html">PHÁI ĐẸP</a></li>
+            </ul><hr>
+        </nav> 
+        <table>
+            <tr>
+                <td>
+                    <p>Hotline: <span>0356776102</span><br>
+                    Liên hệ quảng cáo: <span>0356776102</span><br>
+                    <a href="gioithieu.html">Giới Thiệu</a></p>
+                </td>
+                <td>
+                    <p>Tổng biên tập: Đặng Quang Thành <br>
+                        Phó tổng biên tập: Lý Việt Hà<br>
+                        Phó tổng biên tập:Nguyễn Thế Huy
+                        <br>Tổng thư ký tòa soạn: Đào Ngọc Hiếu 
+                        </p>
+                </td>
+                <td>
+                    Giấy phép xuất bản số 101/GP-BTTTT cấp ngày 24.3.2025 ©<br>
+                    2006-2025 Bản quyền thuộc về Báo Sáng. Cấm sao chép dưới<br>
+                    mọi hình thức nếu không có sự chấp thuận bằng văn bản.
+                </td>
+            </tr>
+        </table>
+    </footer>
+</body>
+</html>

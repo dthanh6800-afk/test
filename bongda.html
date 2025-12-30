@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://kit.fontawesome.com/d9ba072bee.js" crossorigin="anonymous"></script>
+    <title>Báo Sáng</title>
+    <link rel="stylesheet" href="demuc.css">
+    <script src="demuc.js"></script>
+</head>
+<body>
+    <div class="loichao">
+        <span>Chào mừng các bạn đến với Báo Sáng - Nơi chia sẻ tin tức mới nhất hôm nay</span>
+      </div>
+    <header>
+        
+        <ul class="nav-menu">
+            <li><a href="home.html"><img src="logo.png" alt="Logo" ></a></li>
+            <li><a href="home.html" ><i class="fa-solid fa-house"></i> TRANG CHỦ</a></li>
+            <li><a href="nong.html">NÓNG</a></li>
+            <li><a href="bongda.html"class="active">BÓNG ĐÁ</a></li>
+            <li><a href="giaitri.html">GIẢI TRÍ</a></li>
+            <li><a href="thegioi.html">THẾ GIỚI</a></li>
+            <li><a href="phaidep.html">PHÁI ĐẸP</a></li>
+            <li class="search-item">
+                <div class="search-container">
+                    <input type="text" id="search-input" placeholder="Tìm kiếm..." />
+                    <button onclick="searchContent()"><i class="fa-solid fa-magnifying-glass"></i></button>
+                </div>
+            </li>      
+            <li ><span id="userMenu">
+                <!-- Nếu chưa đăng nhập, hiển thị nút Đăng Nhập -->
+                <a href="login.html" id="loginButton"><i class="fa-solid fa-user" ></i></a>
+            </span>
+            <span id="welcomeMessage" style="display:none;">
+                <span id="usernameDisplay"></span>
+                <a href="javascript:void(0);" onclick="logout()">Đăng Xuất</a>
+            </span></li>
+        </ul>
+    </header>
+    <main>
+        <div class="trangchinh"></div>
+            <div class="item"> 
+                <div class="phanchinh">           
+                <div class="item1">
+                        <a class="item11" href="doibong7.html"><img src="Ibrahim Maza.jpg" alt=""><h4>Đội bóng 7 lần vô địch Champions League hỏi mua sao Việt kiều với giá hơn 520 tỷ đồng</h4></a>
+                        <a class="item11" href="cuutuyenthu.html"><img src="cuutuyenthuvietnam.jpg" alt=""><h4>Cựu tuyển thủ Việt Nam Tô Văn Vũ đứt dây chằng đầu gối</h4></a></div>
+                <div class="item1">
+                        <a href="ruclua.html"><img src="rucluahlv.jpg" alt=""><h2>Rực lửa V-League: HLV Popov điên tiết với trọng tài, VAR gặp sự cố hi hữu</h2></a></div>           
+                <div class="item1">
+                        <a class="item11" href="chelsea.html"><img src="chelsea.jpg" alt=""><h4>Chelsea thảm bại, người hâm mộ kêu gọi sa thải HLV Enzo Maresca</h4></a>
+                        <a class="item11" href="cuda.html"><img src="havertz.webp" alt=""><h4>Cú đá khiến Havertz nghỉ hết mùa</h4></a></div>
+                </div><hr>
+                </div>
+            <div class="item">
+                <div class="item2">
+                <a class="item21" href="mancity.html"><img src="mancity.webp" alt=""><h4>Man City vs Newcastle: Khó có niềm vui chiến thắng</h4></a>
+                <a class="item21" href="chungketmuagiai.html"><img src="chungketmuagiai.jpg" alt=""><h4>“Chung kết” của mùa giải</h4></a>
+                <a class="item21" href="cdv.html"><img src="cdvarsenal.webp" alt=""><h4>Với CĐV Arsenal, Van Nistelrooy là kẻ phản diện số một</h4></a>
+                <a class="item21" href="ronaldo.html"><img src="Ronaldo.jpg" alt=""><h4>Ronaldo là VĐV giàu nhất năm 2024</h4></a>
+                </div><hr>
+                </div>  
+            <div class="item">
+                <div class="phannoidung">
+                <div class="item3">
+                    <div class="item31">
+                    <div class="item311"><a href="doibong7.html"><img src="Ibrahim Maza.jpg" alt=""><h3>Đội bóng 7 lần vô địch Champions League hỏi mua sao Việt kiều với giá hơn 520 tỷ đồng</h3>
+                        </a>Tiền vệ Ibrahim Maza được hai đội bóng nổi tiếng là AC Milan và Porto hỏi mua với giá 20 triệu euro.</div>
+                    <div class="item311"><a href="ruclua.html"><img src="rucluahlv.jpg" alt=""><h3>Rực lửa V-League: HLV Popov điên tiết với trọng tài, VAR gặp sự cố hi hữu</h3>
+                        </a>Thể Công Viettel thoát thua trước Đà Nẵng trong trận đấu không có VAR. Thanh Hóa cũng hụt bước khi bị TP HCM cầm hòa 2-2, cùng với việc HLV Popov bị truất quyền chỉ đạo vì phản ứng trọng tài là những điểm nhấn đáng chú ý của 2 trận đấu sớm vòng 13 V-League.</div>
+                    <div class="item311"><a href="cuda.html"><img src="havertz.webp" alt=""><h3>Cú đá khiến Havertz nghỉ hết mùa</h3>
+                        </a>Mikel Arteta xác nhận Kai Havertz dính chấn thương nghiêm trọng theo cách bất ngờ, qua đó khiến tiền vệ người Đức nghỉ thi đấu đến hết mùa.</div>
+                    <div class="item311"><a href="cuutuyenthu.html"><img src="cuutuyenthuvietnam.jpg" alt=""><h3>Cựu tuyển thủ Việt Nam Tô Văn Vũ đứt dây chằng đầu gối</h3>
+                        </a>Sau Nguyễn Xuân Son, Văn Toàn, CLB Thép Xanh Nam Định tiếp tục nhận tin không vui từ chấn thương nặng của Tô Văn Vũ.</div>
+                    <div class="item311"><a href="chelsea.html"><img src="chelsea.jpg" alt=""><h3>Chelsea thảm bại, người hâm mộ kêu gọi sa thải HLV Enzo Maresca</h3>
+                        </a>Chelsea tiếp tục gây thất vọng khi nhận thất bại 0-3 trước Brighton ở vòng 25 Premier League, khiến người hâm mộ phẫn nộ và kêu gọi ban lãnh đạo sa thải HLV Enzo Maresca.</div>
+                    <div class="item311"><a href="mancity.html"><img src="mancity.webp" alt=""><h3>Man City vs Newcastle: Khó có niềm vui chiến thắng</h3>
+                        </a>(PLO)- Phong độ không ổn định, Man City khó có niềm vui chiến thắng khi phải đối mặt với thử thách khó chịu mang tên Newcastle ở vòng 25 Premier League trên sân nhà Etihad. </div>
+                    <div class="item311"><a href="ronaldo.html"><img src="Ronaldo.jpg" alt=""><h3>Ronaldo là VĐV giàu nhất năm 2024</h3>
+                        </a>Trang tin tức thể thao Sportico vừa cho biết, Cristiano Ronaldo một lần nữa đứng đầu danh sách các VĐV được trả lương cao nhất thế giới với tổng thu nhập 260 triệu USD vào năm 2024, đặc biệt trong danh sách không có nữ VĐV nào trong top 100.</div>
+                </div>
+                </div>
+                <div class="item4">
+                    <div><a href="chutichhcm.html"><img src="hcm.png" alt=""></a></div>
+                    <div><a href="https://daibac.com/hoat-huyet-bo-mau/"><img src="quangcao.png" alt=""></a></div>
+                </div>
+                </div>
+                </div>
+            
+
+
+    </main>
+    <p id="bongdaVisitCount">Số lượt truy cập: 0</p>
+    
+    
+    <footer>
+        <nav><p><a href="home.html"><img src="logo.png" alt="Logo" ></a></p></nav>
+        <nav>
+            <hr>
+            <ul>
+                <li><a href="home.html" class="active"><i class="fa-solid fa-house"></i></a></li>
+                <li><a href="nong.html">NÓNG</a></li>
+                <li><a href="bongda.html">BÓNG ĐÁ</a></li>
+                <li><a href="giaitri.html">GIẢI TRÍ</a></li>
+                <li><a href="thegioi.html">THẾ GIỚI</a></li>
+                <li><a href="phaidep.html">PHÁI ĐẸP</a></li>
+            </ul><hr>
+        </nav> 
+        <table>
+            <tr>
+                <td>
+                    <p>Hotline: <span>0356776102</span><br>
+                    Liên hệ quảng cáo: <span>0356776102</span><br>
+                    <a href="gioithieu.html">Giới Thiệu</a></p>
+                </td>
+                <td>
+                    <p>Tổng biên tập: Đặng Quang Thành <br>
+                        Phó tổng biên tập: Lý Việt Hà<br>
+                        Phó tổng biên tập:Nguyễn Thế Huy
+                        <br>Tổng thư ký tòa soạn: Đào Ngọc Hiếu 
+                        </p>
+                </td>
+                <td>
+                    Giấy phép xuất bản số 101/GP-BTTTT cấp ngày 24.3.2025 ©<br>
+                    2006-2025 Bản quyền thuộc về Báo Sáng. Cấm sao chép dưới<br>
+                    mọi hình thức nếu không có sự chấp thuận bằng văn bản.
+                </td>
+            </tr>
+        </table>
+    </footer>
+</body>
+</html>

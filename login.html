@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang Đăng Ký và Đăng Nhập</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <header>
+        <a href="home.html"><img src="logo.png" alt="Baosang"></a>
+    </header>
+    <div class="container">
+        <div id="loginForm">
+            <h2>Đăng Nhập</h2>
+            <form action="javascript:void(0);" onsubmit="login()">
+                <label for="username">Tài Khoản:</label>
+                <input type="text" id="loginUsername" placeholder="Nhập tài khoản" required>
+                <label for="password">Mật khẩu:</label>
+                <input type="password" id="loginPassword" placeholder="Nhập mật khẩu" required>
+                <button type="submit">Đăng Nhập</button>
+                <p>Chưa có tài khoản? <a href="javascript:void(0);" onclick="toggleForms()">Đăng ký ngay</a></p>
+            </form>
+        </div>
+
+        <div id="signupForm" style="display: none;">
+            <h2>Đăng Ký</h2>
+            <form action="javascript:void(0);" onsubmit="signup()">
+                <label for="newUsername">Tài Khoản:</label>
+                <input type="text" id="newUsername" placeholder="Nhập tài khoản" required>
+                <label for="newPassword">Mật khẩu:</label>
+                <input type="password" id="newPassword" placeholder="Nhập mật khẩu" required>
+                <label for="newPassword">Nhập lại mật khẩu:</label>
+                <input type="password" id="newPassword" placeholder="Nhập mật khẩu" required>
+                <button type="submit">Đăng Ký</button>
+                <p>Đã có tài khoản? <a href="javascript:void(0);" onclick="toggleForms()">Đăng nhập ngay</a></p>
+            </form>
+        </div>
+    </div>
+
+    <script src="login.js"></script>
+</body>
+</html>

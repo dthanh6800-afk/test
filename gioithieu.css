@@ -1,0 +1,189 @@
+* {
+    margin: 0;
+    padding: 0;
+    }
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+.loichao {
+  background-color:darkred;
+  color:white;
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;}
+.loichao span {
+  display: inline-block;
+  animation: loichao 15s linear infinite;/* chạy đều-lặp vô hạn*/}
+
+@keyframes loichao {
+  from {transform: translateX(200%);}
+  to {transform: translateX(-100%);}}
+header img {
+    padding-right: 50px;
+    width: 130px;
+    
+}
+a i{
+    margin-right: 5px;
+    padding-top: 3px; 
+}
+header {
+  height: 80px;;
+    top: 0;
+    background-color: darkcyan;
+    color: white;    
+    position: sticky;  /*dính trên màn hình */
+    z-index: 1000; /* Đảm bảo header sẽ luôn hiển thị trên các phần tử khác */
+}
+.nav-menu {
+    display: flex;   
+    list-style: none; 
+    padding: 10px 0;
+}
+
+.nav-menu li {margin: 0 15px;}
+
+.nav-menu a {
+    color: white;
+    text-decoration: none;/*bỏ gạch chân*/
+    font-size: 18px;
+    padding: 10px;
+    transition:  transform 0.2s ease;  
+    
+}
+
+.nav-menu a:hover {color:rgb(80, 68, 68);transform: scale(1.1);
+    
+}
+.nav-menu li:not(:nth-child(1)) {padding-top: 15px;} 
+
+
+
+
+/*--------------------------------------------------------------------------------------------------------------------------*/
+
+#about{
+    margin: 3% 10%;
+    line-height: 30px;
+   
+}
+#about h2,h3{
+    margin-top: 30px;
+    color: darkcyan;
+}
+#about ul{
+    margin-left: 30px;
+}
+
+/* --------------------------------------------------------------------------------------------------------- */
+
+/* style.css */
+
+
+#contact {
+    width: 60%;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+}
+
+.contact-info {
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    font-size: 16px;
+    color: #555;
+}
+
+.contact-info a {
+    color: #007BFF;
+    text-decoration: none;
+}
+
+.contact-info a:hover {
+    text-decoration: underline;
+}
+
+.contact-form {
+    margin-top: 20px;
+}
+
+.contact-form label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.contact-form input, .contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.contact-form button {
+    background-color: #007BFF;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background-color: #0056b3;
+}
+
+
+
+
+
+
+/*--------------------------------------------------------------------------------------------------------------------------*/
+footer {
+    background-color: #f1f1f1;
+    padding: 30px;
+}
+footer table {
+    width: 100%;
+}
+footer table td {
+    vertical-align: top;
+}
+footer span {
+    font-weight: bold; /*kiểu chữ đậm cho sdt*/
+}
+  footer nav ul{
+    overflow: hidden;white-space: nowrap;
+    list-style: none;
+    
+  }footer nav li a{
+    color: darkcyan;
+    text-decoration: none;
+   
+  }footer nav li{
+    display:inline-block; 
+    padding-right:60px;
+    margin: 5px 30px;
+ 
+  }footer nav li:not(:nth-child(6)){border-right: 2px solid darkcyan;}
+  footer nav{
+    text-align: center;
+    font-size: 14px;
+  }
+  
+  footer img{
+   width: 150px;
+  }

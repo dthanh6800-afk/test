@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://kit.fontawesome.com/d9ba072bee.js" crossorigin="anonymous"></script>
+    <title>Báo Sáng</title>
+    <link rel="stylesheet" href="home.css">
+    <script src="home.js"></script>
+</head>
+<body>
+    
+    <div class="loichao">
+        <span>Chào mừng các bạn đến với Báo Sáng - Nơi chia sẻ tin tức mới nhất hôm nay</span>
+    </div>
+    <header>   
+    <nav>
+        <ul class="nav-menu">
+            <li><a href="home.html"><img src="logo.png" alt="Logo" ></a></li>
+            <li><a href="home.html" class="active"><i class="fa-solid fa-house"></i>TRANG CHỦ</a></li>
+            <li><a href="nong.html">NÓNG</a></li>
+            <li><a href="bongda.html">BÓNG ĐÁ</a></li>
+            <li><a href="giaitri.html">GIẢI TRÍ</a></li>
+            <li><a href="thegioi.html">THẾ GIỚI</a></li>
+            <li><a href="phaidep.html">PHÁI ĐẸP</a></li>
+            <li class="search-item">
+                <div class="search-container">
+                    <input type="text" id="search-input" placeholder="Tìm kiếm..." />
+                    <button onclick="searchContent()"><i class="fa-solid fa-magnifying-glass"></i></button>
+                </div>
+            </li>
+            <li ><span id="userMenu">
+                <!-- Nếu chưa đăng nhập, hiển thị nút Đăng Nhập -->
+                <a href="login.html" id="loginButton"><i class="fa-solid fa-user" ></i></a>
+            </span>
+            <span id="welcomeMessage" style="display:none;">
+                <span id="usernameDisplay"></span>
+                <a href="javascript:void(0);" onclick="logout()">Đăng Xuất</a>
+            </span></li>
+        </ul>
+    </nav>
+    </header>
+    <main>
+        
+        <div class="container">
+            <!-- Cột trái -->
+            <div class="left-column">
+                <!-- Section chính ở giữa -->
+                <section class="center-section">
+                    <p><a href="apthapnhietdoi.html"><img src="baohome.jpg" alt="bão bình định"></a></p>
+                    <h2><a href="apthapnhietdoi.html">Áp thấp nhiệt đới hình thành, hướng về <br> vùng biển Bình Định - Ninh Thuận.</a></h2>
+                </section>
+    
+                <!-- 3 Section bên dưới -->
+                <div class="bottom-sections">
+                    <section class="bottom-section">
+                        <p><a href="section1.html"><img src="section1.jpg" alt="chuyển khoản"></a></p>
+                        <h3><a href="section1.html">Bất ngờ được chuyển khoản 73 tỷ đồng, người phụ nữ bật khóc khi biết lý do</a></h3>
+                    </section>
+                    <section class="bottom-section">
+                        <p><a href="section2.html"><img src="section2.jpg" alt="chợ cá"></a></p>
+                        <h3><a href="section2.html">Ngày rằm tháng Giêng, hàng cá phóng sinh đông nghịt, người mua không thèm mặc cả</a></h3>
+                    </section>
+                    <section class="bottom-section">
+                        <p><a href="section3.html"><img src="section3.jpg" alt="hop quốc hội"></a></p>
+                        <h3><a href="section3.html">Đề xuất đổi mới quy trình, rút ngắn thời gian ban hành luật tới 12 tháng</a></h3>
+                    </section>
+                </div>
+    
+                <!-- Các section bên dưới 3 section -->
+                <div class="long-bottom-sections">
+                    <section class="long-section">
+                        <p><a href="trum.html"><img src="trump.jpg" alt="tổng thống trump"></a></p>
+                        <h3><a href="trum.html">Tổng thống Trump ký sắc lệnh cấm dùng ống hút giấy tại các cơ quan liên bang</a></h3>
+                        
+                    </section>
+                    <section class="long-section">
+                        <p><a href="bca.html"><img src="bca.jpg" alt="bộ nội vụ"></a></p>
+                        <h3><a href="bca.html">Khuyến khích cán bộ còn thời gian công tác dưới 5 năm nghỉ hưu</a></h3>
+                    </section>
+                    <section class="long-section">
+                        <p><a href="doibong7.html"><img src="Ibrahim Maza.jpg" alt="Ibrahim Maza"></a></p>
+                        <h3><a href="doibong7.html">Đội bóng 7 lần vô địch Champions League hỏi mua sao Việt kiều với giá hơn 520 tỷ đồng</a></h3>
+                    </section>
+                    <section class="long-section">
+                        <p><a href="xangdau.html"><img src="xangdau.jpg" alt="Giá xăng hôm nay"></a></p>
+                        <h3><a href="xangdau.html">Hôm nay, giá xăng có thể tăng, giá dầu giảm trong kỳ điều hành mới</a></h3>
+                    </section><section class="long-section">
+                        <p><a href="nghihuu.html"><img src="nghihuu.jpg" alt=""></a></p>
+                        <h3><a href="nghihuu.html">Sớm xử lý vướng mắc về chế độ, chính sách với cán bộ nghỉ hưu trước tuổi</a></h3>
+                    </section>
+                    </section><section class="long-section">
+                        <p><a href="doituong.html"><img src="doituong.jpg" alt=""></a></p>
+                        <h3><a href="doituong.html">Đối tượng dùng rìu cướp khoảng 24 cây vàng chưa đầy 30 giây</a></h3>
+                    </section>
+                    </section><section class="long-section">
+                        <p><a href="sapxeplai.html"><img src="xápeplaibomay.jpg" alt=""></a></p>
+                        <h3><a href="sapxeplai.html">Sắp xếp lại bộ máy nhà nước không ảnh hưởng đến môi trường kinh doanh ở Việt Nam</a></h3>
+                    </section>
+                    </section><section class="long-section">
+                        <p><a href="cuutuyenthu.html"><img src="cuutuyenthuvietnam.jpg" alt=""></a></p>
+                        <h3><a href="cuutuyenthu.html">Cựu tuyển thủ Việt Nam Tô Văn Vũ đứt dây chằng đầu gối</a></h3>
+                    </section>
+                    </section><section class="long-section">
+                        <p><a href="ubnd.html"><img src="ubnd.jpg" alt=""></a></p>
+                        <h3><a href="ubnd.html">Nếu còn UBND cấp huyện thì phải có cơ quan quân sự huyện</a></h3>
+                    </section>
+                    </section></section><section class="long-section">
+                        <p><a href="langmo.html"><img src="langmo.jpg" alt=""></a></p>
+                        <h3><a href="langmo.html">Ngắm lăng mộ được mệnh danh là 'đỉnh cao kiến trúc' lăng tẩm triều Nguyễn</a></h3>
+                    </section>
+                        
+                    <h3 class="vietnamtoi">VIỆT NAM QUÊ HƯƠNG TÔI</h3>
+                    </section><section class="long-section">
+                        
+                        <p><a href="baidaquynhon.html"><img src="baidaquynhon.jpg" alt=""></a></p>
+                        <h3><a href="baidaquynhon.html">Bãi đá hình vòng cung ở Quy Nhơn hóa 'dải lụa xanh' hút du khách check-in</a></h3>
+                    </section>
+                    </section><section class="long-section">
+                        <p><a href="hoaphuongvang.html"><img src="hoaphuongvang.jpg" alt=""></a></p>
+                        <h3><a href="hoaphuongvang.html">Đến Bảo Lộc, ngắm phượng vàng khoe sắc ở tu viện Bát Nhã</a></h3>
+                    </section>
+                    </section><section class="long-section">
+                        <p><a href="nhungcanhdep.html"><img src="nhungcanhdep.jpg" alt=""></a></p>
+                        <h3><a href="nhungcanhdep.html">Những cảnh đẹp khiến bạn mê mẩn ngay từ cái nhìn đầu tiên</a></h3>
+                    </section></section><section class="long-section">
+                        <p><a href="thapba.html"><img src="thapba.jpg" alt=""></a></p>
+                        <h3><a href="thapba.html">Cận cảnh Tháp Bà Ponagar ở Nha Trang được xếp hạng di tích quốc gia đặc biệt</a></h3>
+                    </section>
+                </section></section><section class="long-section">
+                    <p><a href="hoaanhdao.html"><img src="hoaanhdao.jpg" alt=""></a></p>
+                    <h3><a href="hoaanhdao.html">Hoa anh đào khoe sắc trên cao nguyên Mộc Châu</a></h3>
+                </section>
+                
+                
+                </div>
+            </div>
+    
+            <!-- Cột phải -->
+            <div class="right-column">
+                
+                <section class="right-section">
+                    <p><a href="mancity.html"><img src="mancity.webp" alt=""></a></p>
+                    <h4><a href="mancity.html">Man City vs Newcastle: Khó có niềm vui chiến thắng</a></h4>
+                    
+                </section>
+                <section class="right-section">
+                    <p><a href="fed.html"><img src="fed.jpg" alt="Chủ tịch FED"></a></p>
+                    <h4><a href="fed.html">Chủ tịch Fed bình luận ảnh hưởng của Tổng thống Trump tới lãi suất của Mỹ</a></h4>
+                </section>
+                <section class="right-section">
+                    <p><a href="tiphu.html"><img src="tiphuelonmusk.jpg" alt="Trợ lý tỉ phú Elon Musk"></a></p>
+                    <h4><a href="tiphu.html">Trợ lý tỉ phú Elon Musk được cấp 'nhầm' quyền truy cập nhạy cảm ở Bộ Tài chính Mỹ</a></h4>
+                </section>
+                <section class="right-section">
+                    <p><a href="dianguc.html"><img src="dianguc.gif" alt=""></a></p>
+                    <h4><a href="dianguc.html">Địa Ngục Độc Thân 4: Chiến thuật "hút hồn" người chơi của cô nàng Lee Si An</a></h4>
+                </section>
+                <section class="right-section">
+                    <p><a href="csgt.html"><img src="csgt.jpg" alt="Khi nào thì CSGT"></a></p>
+                    <h4><a href="csgt.html">Khi nào thì CSGT được dùng vũ lực trấn áp người vi phạm?</a></h4>
+                </section>
+                <hr>
+                <div><h3><a href="nong.html">NÓNG</a></h3>
+                    <section class="right-section">
+                        <p><a href="batdongsan.html"><img src="batdongsan.jpg" alt="Bất động sản"></a></p>
+                        <h4><a href="batdongsan.html">Thay đổi thuế bất động sản và cuộc khủng hoảng nhà ở tại châu Âu</a></h4>
+                        
+                    </section>
+                    <section class="right-section">
+                        <p><a href="fed.html"><img src="fed.jpg" alt="Chủ tịch FED"></a></p>
+                        <h4><a href="fed.html">Chủ tịch Fed bình luận ảnh hưởng của Tổng thống Trump tới lãi suất của Mỹ</a></h4>
+                    </section>
+                    <section class="right-section">
+                        <p><a href="tiphu.html"><img src="tiphuelonmusk.jpg" alt="Trợ lý tỉ phú Elon Musk"></a></p>
+                        <h4><a href="tiphu.html">Trợ lý tỉ phú Elon Musk được cấp 'nhầm' quyền truy cập nhạy cảm ở Bộ Tài chính Mỹ</a></h4>
+                    </section>
+                    <section class="right-section">
+                        <p><a href="tphcm.html"><img src="tphcmmua.jpg" alt="TP.HCM hứng mưa"></a></p>
+                        <h4><a href="tphcm.html">TP.HCM hứng mưa trái mùa kéo dài, dự báo lớn nhất 20 năm qua</a></h4>
+                    </section>
+                    <section class="right-section">
+                        <p><a href="csgt.html"><img src="csgt.jpg" alt="Khi nào thì CSGT"></a></p>
+                        <h4><a href="csgt.html">Khi nào thì CSGT được dùng vũ lực trấn áp người vi phạm?</a></h4>
+                    </section>
+                </div>
+
+                
+                
+                <div class="doitacbaosangs">
+                    <h5>Đối tác chính thức</h5>
+                    <a class="doitacbaosang" href="https://baomoi.com/"><img src="baomoi.png" alt=""></a>
+                    <a class="doitacbaosang" href="https://baophapluat.vn/"><img src="baophapluat.jpg" alt=""></a>
+                    <a class="doitacbaosang" href="https://nhandan.vn/"><img src="baonhandan.jpg" alt=""></a>
+                    <a class="doitacbaosang" href="https://thanhnien.vn/"><img src="baothanhnien.jpg" alt=""></a>
+                    <a class="doitacbaosang" href="https://www.24h.com.vn/"><img src="bao24h.png" alt=""></a>
+                </div>
+                <div class="hocvalamtheotamguonghcm">
+                    <a href="chutichhcm.html"><img src="hcm.png" alt=""></a>
+                </div>
+                <hr>
+                <div><h3 >XU HƯỚNG</h3>
+                    <section class="right-section">
+                        <p><a href="chutichmiss.html"><img src="chutich.jpg" alt=""></a></p>
+                        <h4><a href="chutichmiss.html">Chủ tịch Miss Universe Vietnam nói gì khi có tới 2600 fan ủng hộ cử Hương Ly dự thi</a></h4>
+                        
+                    </section>
+                    <section class="right-section">
+                        <p><a href="fed.html"><img src="fed.jpg" alt="Chủ tịch FED"></a></p>
+                        <h4><a href="fed.html">Chủ tịch Fed bình luận ảnh hưởng của Tổng thống Trump tới lãi suất của Mỹ</a></h4>
+                    </section>
+                    <section class="right-section">
+                        <p><a href="xoainon.html"><img src="xoainon.jpg" alt=""></a></p>
+                        <h4><a href="xoainon.html">Xoài Non: 'Gil Lê là phần ngọt ngào nhất cuộc đời tôi'</a></h4>
+                    </section>
+                    <section class="right-section">
+                        <p><a href="lisa.html"><img src="lisa.png" alt=""></a></p>
+                        <h4><a href="lisa.html">Lisa tại sự kiện ra mắt The White Lotus: Người khen khí chất, kẻ chê "dừ"</a></h4>
+                    </section>
+                    <section class="right-section">
+                        <p><a href="baidaquynhon.html"><img src="baidaquynhon.jpg" alt=""></a></p>
+                        <h4><a href="baidaquynhon.html">Bãi đá hình vòng cung ở Quy Nhơn hóa 'dải lụa xanh' hút du khách check-in</a></h4>
+                    </section>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <p id="homeVisitCount">Số lượt truy cập: 0</p>
+    
+      
+    
+       
+    
+    <footer>
+        <nav><p><a href="home.html"><img src="logo.png" alt="Logo" ></a></p></nav>
+        <nav>
+            <hr>
+            <ul>
+                <li><a href="home.html" class="active"><i class="fa-solid fa-house"></i></a></li>
+                <li><a href="nong.html">NÓNG</a></li>
+                <li><a href="bongda.html">BÓNG ĐÁ</a></li>
+                <li><a href="giaitri.html">GIẢI TRÍ</a></li>
+                <li><a href="thegioi.html">THẾ GIỚI</a></li>
+                <li><a href="phaidep.html">PHÁI ĐẸP</a></li>
+            </ul><hr>
+        </nav>
+        <table>
+            <tr>
+                <td>
+                    <p>Hotline: <span>0356776102</span><br>
+                    Liên hệ quảng cáo: <span>0356776102</span><br>
+                    <a href="gioithieu.html">Giới Thiệu</a>
+                </p>
+                </td>
+                <td>
+                    <p>Tổng biên tập: Đặng Quang Thành <br>
+                        Phó tổng biên tập: Lý Việt Hà<br>
+                        Phó tổng biên tập:Nguyễn Thế Huy
+                        <br>Tổng thư ký tòa soạn: Đào Ngọc Hiếu 
+                        </p>
+                </td>
+                <td>
+                    Giấy phép xuất bản số 101/GP-BTTTT cấp ngày 24.3.2025 ©<br>
+                    2006-2025 Bản quyền thuộc về Báo Sáng. Cấm sao chép dưới<br>
+                    mọi hình thức nếu không có sự chấp thuận bằng văn bản.
+                </td>
+            </tr>
+        </table>
+    </footer>
+</body>
+</html>

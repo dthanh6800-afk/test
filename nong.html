@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://kit.fontawesome.com/d9ba072bee.js" crossorigin="anonymous"></script>
+    <title>Báo Sáng</title>
+    <link rel="stylesheet" href="demuc.css">
+    <script src="demuc.js"></script>
+</head>
+<body>
+    <div class="loichao">
+        <span>Chào mừng các bạn đến với Báo Sáng - Nơi chia sẻ tin tức mới nhất hôm nay</span>
+      </div>
+    <header>
+        
+        <ul class="nav-menu">
+            <li><a href="home.html"><img src="logo.png" alt="Logo" ></a></li>
+            <li><a href="home.html" ><i class="fa-solid fa-house"></i> TRANG CHỦ</a></li>
+            <li><a href="nong.html"class="active">NÓNG</a></li>
+            <li><a href="bongda.html">BÓNG ĐÁ</a></li>
+            <li><a href="giaitri.html">GIẢI TRÍ</a></li>
+            <li><a href="thegioi.html">THẾ GIỚI</a></li>
+            <li><a href="phaidep.html">PHÁI ĐẸP</a></li>
+            <li class="search-item">
+                <div class="search-container">
+                    <input type="text" id="search-input" placeholder="Tìm kiếm..." />
+                    <button onclick="searchContent()"><i class="fa-solid fa-magnifying-glass"></i></button>
+                </div>
+            </li>            
+            <li ><span id="userMenu">
+                <!-- Nếu chưa đăng nhập, hiển thị nút Đăng Nhập -->
+                <a href="login.html" id="loginButton"><i class="fa-solid fa-user" ></i></a>
+            </span>
+            <span id="welcomeMessage" style="display:none;">
+                <span id="usernameDisplay"></span>
+                <a href="javascript:void(0);" onclick="logout()">Đăng Xuất</a>
+            </span></li>
+        </ul>
+    </header>
+    <main>
+        <div class="trangchinh"></div>
+            <div class="item"> 
+                <div class="phanchinh">           
+                <div class="item1">
+                        <a class="item11" href="batdongsan.html"><img src="batdongsan.jpg" alt=""><h4>Thay đổi thuế bất động sản và cuộc khủng hoảng nhà ở tại châu Âu</h4></a>
+                        <a class="item11" href="fed.html"><img src="fed.jpg" alt=""><h4>Chủ tịch Fed bình luận ảnh hưởng của Tổng thống Trump tới lãi suất của Mỹ</h4></a></div>
+                <div class="item1">
+                        <a href="tiphu.html"><img src="tiphuelonmusk.jpg" alt=""><h2>Trợ lý tỉ phú Elon Musk được cấp 'nhầm' quyền truy cập nhạy cảm ở Bộ Tài chính </h2></a></div>           
+                <div class="item1">
+                        <a class="item11" href="tphcm.html"><img src="tphcmmua.jpg" alt=""><h4>TP.HCM hứng mưa trái mùa kéo dài, dự báo lớn nhất 20 năm qua</h4></a>
+                        <a class="item11" href="csgt.html"><img src="csgt.jpg" alt=""><h4>Khi nào thì CSGT được dùng vũ lực trấn áp người vi phạm?</h4></a></div>
+                </div><hr>
+                </div>
+            <div class="item">
+                <div class="item2">
+                <a class="item21" href="trum.html"><img src="trump.jpg" alt=""><h4>Tổng thống Trump ký sắc lệnh cấm dùng ống hút giấy tại các cơ quan liên bang</h4></a>
+                <a class="item21" href="bca.html"><img src="bca.jpg" alt=""><h4>Khuyến khích cán bộ còn thời gian công tác dưới 5 năm nghỉ hưu</h4></a>
+                <a class="item21" href="doibong7.html"><img src="Ibrahim Maza.jpg" alt=""><h4>Đội bóng 7 lần vô địch Champions League hỏi mua sao Việt kiều với giá hơn 520 tỷ đồng</h4></a>
+                <a class="item21" href="xangdau.html"><img src="xangdau.jpg" alt=""><h4>Hôm nay, giá xăng có thể tăng, giá dầu giảm trong kỳ điều hành mới</h4></a>
+                </div><hr>
+                </div>  
+            <div class="item">
+                <div class="phannoidung">
+                <div class="item3">
+                    <div class="item31">
+                    <div class="item311"><a href="nghihuu.html"><img src="nghihuu.jpg" alt=""><h3>Sớm xử lý vướng mắc về chế độ, chính sách với cán bộ nghỉ hưu trước tuổi</h3>
+                        </a>TPO - Trưởng ban tổ chức Trung ương đề nghị Bộ Nội vụ báo cáo Đảng ủy Chính phủ để trong tuần này báo cáo cấp có thẩm quyền xem xét, có hướng xử lý đồng bộ.</div>
+                    <div class="item311"><a href="doituong.html"><img src="doituong.jpg" alt=""><h3>Đối tượng dùng rìu cướp khoảng 24 cây vàng chưa đầy 30 giây</h3>
+                        </a>Thống kê, đối tượng dùng rìu đập vỡ tủ kính cướp tiệm vàng tại thị trấn Di Linh (huyện Di Linh, Lâm Đồng) đã lấy đi số lượng lớn dây chuyền, ước khoảng 24 cây vàng.</div>
+                    <div class="item311"><a href="sapxeplai.html"><img src="xápeplaibomay.jpg" alt=""><h3>Sắp xếp lại bộ máy nhà nước không ảnh hưởng đến môi trường kinh doanh ở Việt Nam</h3>
+                        </a>Người Phát ngôn Bộ Ngoại giao Phạm Thu Hằng khẳng định quá trình sắp xếp cơ cấu lại bộ máy nhà nước không ảnh hưởng đến môi trường đầu tư kinh doanh ở Việt Nam.</div>
+                    <div class="item311"><a href="cuutuyenthu.html"><img src="cuutuyenthuvietnam.jpg" alt=""><h3>Cựu tuyển thủ Việt Nam Tô Văn Vũ đứt dây chằng đầu gối</h3>
+                        </a>Cựu tuyển thủ Việt Nam Tô Văn Vũ đứt dây chằng đầu gối</div>
+                    <div class="item311"><a href="ubnd.html"><img src="ubnd.jpg" alt=""><h3>Nếu còn UBND cấp huyện thì phải có cơ quan quân sự huyện</h3>
+                        </a>Tại cuộc thảo luận tổ ngày 13/2, đại biểu Quốc hội tỉnh Hải Dương đề nghị không bỏ cơ quan quân sự cấp huyện.</div>
+                    <div class="item311"><a href="langmo.html"><img src="langmo.jpg" alt=""><h3>Ngắm lăng mộ được mệnh danh là 'đỉnh cao kiến trúc' lăng tẩm triều Nguyễn</h3>
+                        </a> Ứng Lăng là nơi an nghỉ của Khải Định, vị vua thứ 12 của triều Nguyễn được đánh giá là đỉnh cao kiến trúc lăng tẩm triều Nguyễn.</div>
+                    <div class="item311"><a href="batdongsan.html"><img src="batdongsan.jpg" alt=""><h3>Thay đổi thuế bất động sản và cuộc khủng hoảng nhà ở tại châu Âu</h3>
+                        </a>Sau khi Tây Ban Nha đề xuất đánh thuế bất động sản 100% đối với người mua ngoài EU, ngày càng có nhiều lo ngại rằng các quốc gia lớn khác ở châu Âu cũng sẽ thực hiện các biện pháp tương tự.</div>
+                </div>
+                </div>
+                <div class="item4">
+                    <div><a href="chutichhcm.html"><img src="hcm.png" alt=""></a></div>
+                    <div><a href="https://traxanhkhongdo.com.vn/"><img src="traxanh0do.jpg" alt=""></a></div>
+                </div>
+                </div>
+                </div>
+                       
+
+    </main>
+    <p id="nongVisitCount">Số lượt truy cập: 0</p>
+    
+    
+    <footer>
+        <nav><p><a href="home.html"><img src="logo.png" alt="Logo" ></a></p></nav>
+        <nav>
+            <hr>
+            <ul>
+                <li><a href="home.html" class="active"><i class="fa-solid fa-house"></i></a></li>
+                <li><a href="nong.html">NÓNG</a></li>
+                <li><a href="bongda.html">BÓNG ĐÁ</a></li>
+                <li><a href="giaitri.html">GIẢI TRÍ</a></li>
+                <li><a href="thegioi.html">THẾ GIỚI</a></li>
+                <li><a href="phaidep.html">PHÁI ĐẸP</a></li>
+            </ul><hr>
+        </nav> 
+        <table>
+            <tr>
+                <td>
+                    <p>Hotline: <span>0356776102</span><br>
+                    Liên hệ quảng cáo: <span>0356776102</span><br>
+                    <a href="gioithieu.html">Giới Thiệu</a></p>
+                </td>
+                <td>
+                    <p>Tổng biên tập: Đặng Quang Thành <br>
+                    Phó tổng biên tập: Lý Việt Hà<br>
+                    Phó tổng biên tập:Nguyễn Thế Huy
+                    <br>Tổng thư ký tòa soạn: Đào Ngọc Hiếu 
+                    </p>
+                </td>
+                <td>
+                    Giấy phép xuất bản số 101/GP-BTTTT cấp ngày 24.3.2025 ©<br>
+                    2006-2025 Bản quyền thuộc về Báo Sáng. Cấm sao chép dưới<br>
+                    mọi hình thức nếu không có sự chấp thuận bằng văn bản.
+                </td>
+            </tr>
+        </table>
+    </footer>
+</body>
+</html>

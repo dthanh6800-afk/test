@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://kit.fontawesome.com/d9ba072bee.js" crossorigin="anonymous"></script>
+    <title>Báo Sángt</title>
+    <link rel="stylesheet" href="demuc.css">
+    <script src="demuc.js"></script>
+</head>
+<body>
+    <div class="loichao">
+        <span>Chào mừng các bạn đến với Báo Sáng - Nơi chia sẻ tin tức mới nhất hôm nay</span>
+      </div>
+    <header>
+        
+        <ul class="nav-menu">
+            <li><a href="home.html"><img src="logo.png" alt="Logo" ></a></li>
+            <li><a href="home.html" ><i class="fa-solid fa-house"></i> TRANG CHỦ</a></li>
+            <li><a href="nong.html">NÓNG</a></li>
+            <li><a href="bongda.html">BÓNG ĐÁ</a></li>
+            <li><a href="giaitri.html">GIẢI TRÍ</a></li>
+            <li><a href="thegioi.html">THẾ GIỚI</a></li>
+            <li><a href="phaidep.html"class="active">PHÁI ĐẸP</a></li>
+            <li class="search-item">
+                <div class="search-container">
+                    <input type="text" id="search-input" placeholder="Tìm kiếm..." />
+                    <button onclick="searchContent()"><i class="fa-solid fa-magnifying-glass"></i></button>
+                </div>
+            </li>  
+            <li ><span id="userMenu">
+                <!-- Nếu chưa đăng nhập, hiển thị nút Đăng Nhập -->
+                <a href="login.html" id="loginButton"><i class="fa-solid fa-user" ></i></a>
+            </span>
+            <span id="welcomeMessage" style="display:none;">
+                <span id="usernameDisplay"></span>
+                <a href="javascript:void(0);" onclick="logout()">Đăng Xuất</a>
+            </span></li>
+        </ul>
+    </header>
+    
+    <main>
+        <div class="trangchinh"></div>
+            <div class="item"> 
+                <div class="phanchinh">           
+                <div class="item1">
+                        <a class="item11" href="thanhhuyen.html"><img src="thanhhuyen.jpg" alt=""><h4>Thanh Thanh Huyền diện một chiếc áo đi khắp Italy sau sự cố mất vali</h4></a>
+                        <a class="item11" href="lisa.html"><img src="lisa.png" alt=""><h4>Lisa tại sự kiện ra mắt The White Lotus: Người khen khí chất, kẻ chê "dừ"</h4></a></div>
+                <div class="item1">
+                        <a href="hoahauynhi.html"><img src="hoahauynhi.jpg" alt=""><h2>Hoa hậu Ý Nhi gây ý kiến trái chiều khi khoe clip tập luyện cho Miss World</h2></a></div>           
+                <div class="item1">
+                        <a class="item11" href="hoahauthanhthuy.html"><img src="hoahauthanhthuy.jpg" alt=""><h4>Hoa hậu Thanh Thủy biến hóa phong cách tài tình với loạt trang phục trắng</h4></a>
+                        <a class="item11" href="ynhi.html"><img src="y-nhi.jpg" alt=""><h4>Vừa khoe ảnh trong phòng tập, Hoa hậu Ý Nhi lại khiến fan sắc đẹp lo ngại</h4></a></div>
+                </div><hr>
+                </div>
+            <div class="item">
+                <div class="item2">
+                <a class="item21" href="ynhi.html"><img src="y-nhi.jpg" alt=""><h4>Vừa khoe ảnh trong phòng tập, Hoa hậu Ý Nhi lại khiến fan sắc đẹp lo ngại</h4></a>
+                <a class="item21" href="lisa.html"><img src="lisa.png" alt=""><h4>Lisa tại sự kiện ra mắt The White Lotus: Người khen khí chất, kẻ chê "dừ"</h4></a>
+                <a class="item21" href="chutichmiss.html"><img src="chutich.jpg" alt=""><h4>Chủ tịch Miss Universe Vietnam nói gì khi có tới 2600 fan ủng hộ cử Hương Ly dự thi</h4></a>
+                <a class="item21" href="dianguc.html"><img src="dianguc.gif" alt=""><h4>Địa Ngục Độc Thân 4: Chiến thuật "hút hồn" người chơi của cô nàng Lee Si An</h4></a>
+                </div><hr>
+                </div>  
+            <div class="item">
+                <div class="phannoidung">
+                <div class="item3">
+                    <div class="item31">
+                    <div class="item311"><a href="dianguc.html"><img src="dianguc.gif" alt=""><h3>Địa Ngục Độc Thân 4: Chiến thuật "hút hồn" người chơi của cô nàng Lee Si An</h3>
+                        </a>Lee Si An "hút hồn" dàn mỹ nam Địa Ngục Độc Thân 4 nhờ những tạo hình thời trang sành điệu. Mỹ nữ đào hoa nhất show hẹn hò "cân đẹp" những bộ cánh cầu kỳ, màu sắc nổi bật.</div>
+                    <div class="item311"><a href="thanhhuyen.html"><img src="thanhhuyen.jpg" alt=""><h3>Thanh Thanh Huyền diện một chiếc áo đi khắp Italy sau sự cố mất vali</h3>
+                        </a>.</div>
+                    <div class="item311"><a href="hoahauthanhthuy.html"><img src="hoahauthanhthuy.jpg" alt=""><h3>Hoa hậu Thanh Thủy biến hóa phong cách tài tình với loạt trang phục trắng</h3>
+                        </a>Trong loạt ảnh với các loại trang phục màu trắng được Hoa hậu Thanh Thủy chia sẻ gần đây, có thể thấy nàng hậu có sự "biến hóa" tài tình, mang đến nhiều phong cách khác nhau.</div>
+                    <div class="item311"><a href="hoahauynhi.html"><img src="hoahauynhi.jpg" alt=""><h3>Hoa hậu Ý Nhi gây ý kiến trái chiều khi khoe clip tập luyện cho Miss World</h3>
+                        </a>Đại diện Việt Nam tại Miss World lần thứ 72 là Hoa hậu Huỳnh Trần Ý Nhi đang rất tích cực tập luyện để đến với lễ hội nhan sắc lớn nhất hành tinh. Tuy nhiên, video về việc tập nhảy mới đây của nàng hậu lại gây ý kiến trái chiều.
+                    </div>
+                    <div class="item311"><a href="ynhi.html"><img src="y-nhi.jpg" alt=""><h3>Vừa khoe ảnh trong phòng tập, Hoa hậu Ý Nhi lại khiến fan sắc đẹp lo ngại</h3>
+                        </a>Quả thực là nhìn vào tấm ảnh mới nhất của Hoa hậu Ý Nhi, nhiều người đã lo ngại cho khả năng cạnh tranh của nàng hậu ở đường đua nhan sắc đòi hỏi nhiều thể lực như Miss World 2025.</div>
+                    <div class="item311"><a href="chutichmiss.html"><img src="chutich.jpg" alt=""><h3>Chủ tịch Miss Universe Vietnam nói gì khi có tới 2600 fan ủng hộ cử Hương Ly dự thi</h3>
+                        </a> Sau khi một fanpage nhan sắc Việt đăng trưng cầu ý kiến, có tới 2600 người hâm mộ ủng hộ Á hậu Hương Ly được chỉ định tham gia Miss Universe 2025. Chủ tịch tổ chức Miss Universe Vietnam, ông Valentin Tran đã ngay lập tức lên tiếng về việc này. </div>
+                    <div class="item311"><a href="lisa.html"><img src="lisa.png" alt=""><h3>Lisa tại sự kiện ra mắt The White Lotus: Người khen khí chất, kẻ chê "dừ"</h3>
+                        </a>Lisa xuất hiện tại buổi công chiếu với chiếc váy công chúa nổi bật và makeup tone hồng ấn tượng. Dẫu vậy, cô nàng vẫn vấp phải nhiều ý kiến trái chiều.</div>
+                </div>
+                </div>
+                <div class="item4">
+                    <div><a href="chutichhcm.html"><img src="hcm.png" alt=""></a></div>
+                    <div><a href="https://traxanhkhongdo.com.vn/"><img src="traxanh0do.jpg" alt=""></a></div>
+                </div>
+                </div>
+                </div>
+            
+
+
+    </main>
+    <p id="phaidepVisitCount">Số lượt truy cập: 0</p>
+    
+    
+    <footer>
+        <nav><p><a href="home.html"><img src="logo.png" alt="Logo" ></a></p></nav>
+        <nav>
+            <hr>
+            <ul>
+                <li><a href="home.html" class="active"><i class="fa-solid fa-house"></i></a></li>
+                <li><a href="nong.html">NÓNG</a></li>
+                <li><a href="bongda.html">BÓNG ĐÁ</a></li>
+                <li><a href="giaitri.html">GIẢI TRÍ</a></li>
+                <li><a href="thegioi.html">THẾ GIỚI</a></li>
+                <li><a href="phaidep.html">PHÁI ĐẸP</a></li>
+            </ul><hr>
+        </nav> 
+        <table>
+            <tr>
+                <td>
+                    <p>Hotline: <span>0356776102</span><br>
+                    Liên hệ quảng cáo: <span>0356776102</span><br>
+                    <a href="gioithieu.html">Giới Thiệu</a></p>
+                </td>
+                <td>
+                    <p>Tổng biên tập: Đặng Quang Thành <br>
+                        Phó tổng biên tập: Lý Việt Hà<br>
+                        Phó tổng biên tập:Nguyễn Thế Huy
+                        <br>Tổng thư ký tòa soạn: Đào Ngọc Hiếu 
+                        </p>
+                </td>
+                <td>
+                    Giấy phép xuất bản số 101/GP-BTTTT cấp ngày 24.3.2025 ©<br>
+                    2006-2025 Bản quyền thuộc về Báo Sáng. Cấm sao chép dưới<br>
+                    mọi hình thức nếu không có sự chấp thuận bằng văn bản.
+                </td>
+            </tr>
+        </table>
+    </footer>
+</body>
+</html>

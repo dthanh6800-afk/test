@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <script src="https://kit.fontawesome.com/d9ba072bee.js" crossorigin="anonymous"></script>
+        <title>Báo Sáng</title>
+        <link rel="stylesheet" href="gioithieu.css">
+        
+    </head>
+    <body>
+        <div class="loichao">
+            <span>Chào mừng các bạn đến với Báo Sáng - Nơi chia sẻ tin tức mới nhất hôm nay</span>
+        </div>
+        <header>   
+        <nav>
+            <ul class="nav-menu">
+                <li><a href="home.html"><img src="logo.png" alt="Logo" ></a></li>
+                <li><a href="home.html" class="active"><i class="fa-solid fa-house"></i>TRANG CHỦ</a></li>
+                <li><a href="nong.html">NÓNG</a></li>
+                <li><a href="bongda.html">BÓNG ĐÁ</a></li>
+                <li><a href="giaitri.html">GIẢI TRÍ</a></li>
+                <li><a href="thegioi.html">THẾ GIỚI</a></li>
+                <li><a href="phaidep.html">PHÁI ĐẸP</a></li>
+                   <li ><span id="userMenu">
+                        <!-- Nếu chưa đăng nhập, hiển thị nút Đăng Nhập -->
+                        <a href="login.html" id="loginButton"><i class="fa-solid fa-user" ></i></a>
+                    </span>
+                    <span id="welcomeMessage" style="display:none;">
+                        <span id="usernameDisplay"></span>
+                        <a href="javascript:void(0);" onclick="logout()">Đăng Xuất</a>
+                    </span></li>
+            </ul>
+        </nav>
+        </header>
+    <main>
+        
+    <section id="about">
+        <h2>Giới Thiệu Về Báo Sáng</h2>
+        
+        <p><strong>Báo Sáng</strong> là một trong những tờ báo điện tử uy tín tại Việt Nam, được thành lập với mục tiêu cung cấp cho độc giả những tin tức chính xác, nhanh chóng, và đa chiều về các vấn đề xã hội, chính trị, văn hóa, thể thao, và giải trí.</p>
+        
+        <p>Chúng tôi hiểu rằng trong thế giới thông tin hiện đại, việc cung cấp tin tức kịp thời, trung thực là vô cùng quan trọng. Với đội ngũ biên tập viên và phóng viên giàu kinh nghiệm, chúng tôi cam kết mang đến những bài viết chất lượng, phản ánh đầy đủ các góc nhìn của xã hội.</p>
+        
+        <p><strong>Sứ Mệnh:</strong> <em>Báo Sáng</em> mong muốn trở thành nguồn tin cậy, cung cấp cho độc giả không chỉ tin tức mà còn là các phân tích sâu sắc về những sự kiện quan trọng. Chúng tôi luôn nỗ lực để là cầu nối thông tin giữa chính quyền, cộng đồng và các tổ chức xã hội.</p>
+        
+        <p><strong>Tầm Nhìn:</strong> Trở thành một trong những tờ báo điện tử hàng đầu tại Việt Nam và khu vực Đông Nam Á, nơi mỗi bài viết đều mang đến giá trị thật sự cho người đọc.</p>
+        
+        <h3>Đội Ngũ Của Chúng Tôi</h3>
+        <ul>
+            <li>Tổng biên tập: Đặng Quang Thành</li>
+            <li>Phó tổng biên tập: Lý Việt Hà</li>
+            <li>Phó tổng biên tập:Nguyễn Thế Huy</li>
+            <li>Tổng thư ký tòa soạn: Đào Ngọc Hiếu</li>
+        </ul>
+        <p>Đội ngũ của <strong>Báo Sáng</strong> gồm các nhà báo, chuyên gia, và biên tập viên dày dặn kinh nghiệm trong ngành báo chí. Họ là những người luôn đồng hành cùng độc giả, tìm kiếm và phân tích các sự kiện để cung cấp thông tin hữu ích nhất. Chúng tôi tin rằng chất lượng thông tin là yếu tố quan trọng nhất tạo nên sự uy tín của một trang báo.</p>
+        
+        <h3>Chuyên Mục Chính Của Báo</h3>
+        <ul>
+            <li><strong>Nóng:</strong> Cập nhật tin tức nóng hổi, sự kiện quan trọng trong và ngoài nước diễn ra trong ngày.</li>
+            <li><strong>Bóng đá:</strong> Cung cấp tin tức thể thao, đặc biệt là bóng đá trong nước và quốc tế, các giải đấu, trận đấu, và sự kiện bóng đá lớn.</li>
+            <li><strong>Giải trí:</strong> Tin tức về âm nhạc, điện ảnh, showbiz và các hoạt động giải trí hấp dẫn.</li>
+            <li><strong>Thế giới:</strong> Cập nhật tin tức quốc tế, những sự kiện và vấn đề nóng đang diễn ra trên toàn cầu.</li>
+            <li><strong>Phái đẹp:</strong> Các bài viết về xu hướng thời trang, làm đẹp, sức khỏe, và phong cách sống dành cho phái nữ.</li>
+        </ul>
+        
+        <p>Chúng tôi không chỉ cung cấp tin tức mà còn mong muốn truyền tải thông điệp, chia sẻ quan điểm, và tạo dựng một cộng đồng đọc giả có thể cùng thảo luận và chia sẻ thông tin. Hãy đồng hành cùng <strong>Báo Sáng</strong> để không bỏ lỡ những thông tin nóng hổi và phân tích sâu sắc về mọi lĩnh vực trong xã hội.</p>
+        
+        <h3>Liên Hệ Với Chúng Tôi</h3>
+        <p>Chúng tôi luôn sẵn sàng lắng nghe và tiếp nhận ý kiến đóng góp từ độc giả. Nếu bạn có bất kỳ câu hỏi nào, hãy liên hệ với chúng tôi qua các kênh thông tin bên dưới.</p>
+    </section>
+                
+                
+    <section id="contact">
+        <h2>Thông Tin Liên Hệ</h2>
+        
+        <div class="contact-info">
+            <p><strong>Địa chỉ:</strong> Phố Trịnh Văn Bô, Nam Từ Liêm,Hà Nội, Việt Nam</p>
+            <p><strong>Điện thoại:</strong> (035) 6776 102</p>
+            <p><strong>Email:</strong> baosang@gmail.com</p>
+            <p><strong>Facebook:</strong> <a href="https://facebook.com/baosang" target="_blank">facebook.com/baosang.vn</a></p>
+        </div>
+
+        <div class="contact-form">
+            <h3>Gửi Thông Tin Liên Hệ</h3>
+            <form id="contact-form" action="submit_form.php" method="POST">
+                <label for="name">Tên của bạn:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email của bạn:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Tin nhắn:</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+
+                <button type="submit">Gửi</button>
+            </form>
+        </div>
+    </section>
+
+    <script src="gioithieu.js"></script>
+            
+                           
+            </div>
+           
+    </main>
+    <footer>
+        <nav><p><a href="home.html"><img src="logo.png" alt="Logo" ></a></p></nav>
+        <nav>
+            <hr>
+            <ul>
+                <li><a href="home.html" class="active"><i class="fa-solid fa-house"></i></a></li>
+                <li><a href="nong.html">NÓNG</a></li>
+                <li><a href="bongda.html">BÓNG ĐÁ</a></li>
+                <li><a href="giaitri.html">GIẢI TRÍ</a></li>
+                <li><a href="thegioi.html">THẾ GIỚI</a></li>
+                <li><a href="phaidep.html">PHÁI ĐẸP</a></li>
+            </ul><hr>
+        </nav>
+        <table>
+            <tr>
+                <td>
+                    <p>Hotline: <span>0356776102</span><br>
+                    Liên hệ quảng cáo: <span>0356776102</span></p>
+                </td>
+                <td>
+                    <p>Tổng biên tập: Đặng Quang Thành <br>
+                        Phó tổng biên tập: Lý Việt Hà<br>
+                        Phó tổng biên tập:Nguyễn Thế Huy
+                        <br>Tổng thư ký tòa soạn: Đào Ngọc Hiếu 
+                        </p>
+                </td>
+                <td>
+                    Giấy phép xuất bản số 101/GP-BTTTT cấp ngày 24.3.2025 ©<br>
+                    2006-2025 Bản quyền thuộc về Báo Sáng. Cấm sao chép dưới<br>
+                    mọi hình thức nếu không có sự chấp thuận bằng văn bản.
+                </td>
+            </tr>
+        </table>
+    </footer>
+</body>
+</html>

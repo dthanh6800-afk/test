@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <script src="https://kit.fontawesome.com/d9ba072bee.js" crossorigin="anonymous"></script>
+        <title>Báo Sáng</title>
+        <link rel="stylesheet" href="noidung.css">
+        <script src="noidung.js"></script>
+    </head>
+    <body>
+        <div class="loichao">
+            <span>Chào mừng các bạn đến với Báo Sáng - Nơi chia sẻ tin tức mới nhất hôm nay</span>
+        </div>
+        <header>   
+        <nav>
+            <ul class="nav-menu">
+                <li><a href="home.html"><img src="logo.png" alt="Logo" ></a></li>
+                <li><a href="home.html" class="active"><i class="fa-solid fa-house"></i>TRANG CHỦ</a></li>
+                <li><a href="nong.html">NÓNG</a></li>
+                <li><a href="bongda.html">BÓNG ĐÁ</a></li>
+                <li><a href="giaitri.html">GIẢI TRÍ</a></li>
+                <li><a href="thegioi.html">THẾ GIỚI</a></li>
+                <li><a href="phaidep.html">PHÁI ĐẸP</a></li>
+                   <li ><span id="userMenu">
+                        <!-- Nếu chưa đăng nhập, hiển thị nút Đăng Nhập -->
+                        <a href="login.html" id="loginButton"><i class="fa-solid fa-user" ></i></a>
+                    </span>
+                    <span id="welcomeMessage" style="display:none;">
+                        <span id="usernameDisplay"></span>
+                        <a href="javascript:void(0);" onclick="logout()">Đăng Xuất</a>
+                    </span></li>
+            </ul>
+        </nav>
+        </header>
+    <main>
+        <div class="trangchinh">
+            <div class="phannoidung"data-time="2025-2-29">
+                    <h1>Thanh Thanh Huyền diện một chiếc áo đi khắp Italy sau sự cố mất vali</h1>
+                    <audio controls>
+                        <source src="thanhhuyen.mp3" type="audio/mp3">                  
+                        </audio>
+                <p class="p2">MC Thanh Thanh Huyền tích cực phối một chiếc áo khoác thành nhiều outfit sau sự cố mất hành lý khi đến Italy.<br>
+                </p>        
+                   <p>
+                    Thanh Thanh Huyền khoe ảnh ở Rome với bộ trang phục 'nửa kín nửa hở'. Cô mặc áo cổ sâu trễ nải bên trong, phía ngoài khoác áo blazer da dáng dài tạo vẻ cá tính.
+                   <br><br> Bộ trang phục được Thanh Thanh Huyền tôn nét sang chảnh bằng khăn choàng Louis Vuitton cùng túi xách, trang sức Chanel, tổng giá trị gần 200 triệu đồng.<br>
+                    <img src="thanhhuyen.jpg" alt=""><br>
+                    Thanh Thanh Huyền cho biết cô 'bỏ qua tất cả' để tiếp tục ngắm các cảnh đẹp ở Italy. Sau khi làm việc với cảnh sát địa phương, cô tiếp tục check-in nhiều địa điểm. Chiếc áo khoác da được người đẹp sử dụng để phối cùng áo cổ lọ, quần ống suông
+                    <br><br>Thiết kế này cũng được Thanh Thanh Huyền mặc trong những bức hình chụp tại Firenze, nơi cô dừng chân đầu tiên khi đến Italy.
+                    <br><br>Lúc đó, mỹ nhân sinh năm 1995 phối blazer da cùng áo thun cổ bẻ dáng croptop, quần cạp trễ và xách túi Bottega Veneta để làm điểm nhấn cho trang phục.
+                </p>
+                <p class="p2">Tác giả:Trang Shaelyn</p>
+                <p class="time-ago" ></p>
+                <script src="noidung.js"></script>
+            
+                           
+            </div>
+            <div class="cotphai">
+                <h3>TIN LIÊN QUAN</h3>
+                <div class="tinlienquan">
+                    <div><a href="dianguc.html"><img src="dianguc.gif" alt=""><h5>Địa Ngục Độc Thân 4: Chiến thuật "hút hồn" người chơi của cô nàng Lee Si An</h5></a></div>
+                    <div><a href="hoahauthanhthuy.html"><img src="hoahauthanhthuy.jpg" alt=""><h5>Hoa hậu Thanh Thủy biến hóa phong cách tài tình với loạt trang phục trắng</h5></a></div>
+                    <div><a href="lisa.html"><img src="lisa.png" alt=""><h5>Lisa tại sự kiện ra mắt The White Lotus: Người khen khí chất, kẻ chê "dừ"</h5></a></div>
+                    <div><a href="hoahauynhi.html"><img src="hoahauynhi.jpg" alt=""><h5>Hoa hậu Ý Nhi gây ý kiến trái chiều khi khoe clip tập luyện cho Miss World</h5></a></div>
+                    <div><a href="thanhhuyen.html"><img src="thanhhuyen.jpg" alt=""><h5>Thanh Thanh Huyền diện một chiếc áo đi khắp Italy sau sự cố mất vali</h5></a></div>
+                    <div><a href="ynhi.html"><img src="y-nhi.jpg" alt=""><h5>Vừa khoe ảnh trong phòng tập, Hoa hậu Ý Nhi lại khiến fan sắc đẹp lo ngại</h5></a></div>
+                </div>
+                <div class="cotphaiduoi"><a href="chutichhcm.html"><img src="hcm.png" alt=""></a></div>
+                <div class="cotphaiduoi"><a href="https://traxanhkhongdo.com.vn/"><img src="traxanh0do.jpg" alt=""></a></div>
+            </div>
+            <p id="thanhhuyenVisitCount">Số lượt truy cập: 0</p>
+    </main>
+    <footer>
+        <nav><p><a href="home.html"><img src="logo.png" alt="Logo" ></a></p></nav>
+        <nav>
+            <hr>
+            <ul>
+                <li><a href="home.html" class="active"><i class="fa-solid fa-house"></i></a></li>
+                <li><a href="nong.html">NÓNG</a></li>
+                <li><a href="bongda.html">BÓNG ĐÁ</a></li>
+                <li><a href="giaitri.html">GIẢI TRÍ</a></li>
+                <li><a href="thegioi.html">THẾ GIỚI</a></li>
+                <li><a href="phaidep.html">PHÁI ĐẸP</a></li>
+            </ul><hr>
+        </nav>
+        <table>
+            <tr>
+                <td>
+                    <p>Hotline: <span>0356776102</span><br>
+                    Liên hệ quảng cáo: <span>0356776102</span></p>
+                </td>
+                <td>
+                    <p>Tổng biên tập: Đặng Quang Thành <br>
+                        Phó tổng biên tập: Lý Việt Hà<br>
+                        Phó tổng biên tập:Nguyễn Thế Huy
+                        <br>Tổng thư ký tòa soạn: Đào Ngọc Hiếu 
+                        </p>
+                </td>
+                <td>
+                    Giấy phép xuất bản số 101/GP-BTTTT cấp ngày 24.3.2025 ©<br>
+                    2006-2025 Bản quyền thuộc về Báo Sáng. Cấm sao chép dưới<br>
+                    mọi hình thức nếu không có sự chấp thuận bằng văn bản.
+                </td>
+            </tr>
+        </table>
+    </footer>
+</body>
+</html>
